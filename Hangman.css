@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", system-ui, -apple-system, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: #5E63BA;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    width: 850px;
+    max-width: 100%;
+    padding: 50px 40px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.hangman-box {
+    text-align: center;
+}
+
+.hangman-box canvas {
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 240 / 280;
+    user-select: none;
+    display: block;
+    margin: 0 auto;
+}
+
+.hangman-box h1 {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.game-box {
+    flex: 1;
+}
+
+.word-display {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    margin-bottom: 40px;
+}
+
+.word-display .letter {
+    width: 28px;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-bottom: 3px solid #000000;
+}
+
+.word-display .letter.guessed {
+    border-color: transparent;
+}
+
+.game-box h4 {
+    text-align: center;
+    font-size: 1.05rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.game-box h4 b {
+    font-weight: 700;
+}
+
+.guesses-text b {
+    color: #d93025;
+}
+
+.keyboard {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 35px;
+}
+
+.keyboard button {
+    flex: 1 1 calc(100% / 9 - 7px);
+    max-width: 48px;
+    min-width: 32px;
+    padding: 10px 5px;
+    border: none;
+    border-radius: 5px;
+    background: #5E63BA;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+.keyboard button:hover:not(:disabled) {
+    background: #8286c9;
+}
+
+.keyboard button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.game-modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    z-index: 999;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.game-modal.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.game-modal .content {
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.game-modal h4 {
+    font-size: 1.6rem;
+}
+
+.game-modal p {
+    margin: 15px 0 30px;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.game-modal p b {
+    color: #5E63BA;
+    font-weight: 700;
+}
+
+.play-again {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    background: #5E63BA;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.play-again:hover {
+    background: #8286c9;
+}
+
+@media (max-width: 781px) {
+    .container {
+        flex-direction: column;
+        gap: 35px;
+        padding: 30px 20px;
+    }
+
+    .hangman-box canvas {
+        width: 200px;
+    }
+
+    .hangman-box h1 {
+        font-size: 1.3rem;
+    }
+
+    .game-box {
+        width: 100%;
+    }
+
+    .game-box h4 {
+        font-size: 0.95rem;
+    }
+
+    .word-display {
+        gap: 7px;
+    }
+
+    .word-display .letter {
+        width: 25px;
+        font-size: 1.6rem;
+    }
+
+    .keyboard {
+        gap: 5px;
+        padding: 9px 3px;
+    }
+
+    .game-modal .content {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 25px 12px;
+    }
+
+    .hangman-box canvas {
+        width: 160px;
+    }
+
+    .keyboard button {
+        font-size: 0.85rem;
+        padding: 8px 2px;
+    }
+}
