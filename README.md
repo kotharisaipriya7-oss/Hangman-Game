@@ -47,7 +47,7 @@ Good guess! 'p' is in the word.
 
 ## Web Version (extra)
 
-A browser version with an on-screen keyboard, hints, a drawn hangman and a Play Again button. It uses a longer list of 38 tech-themed words.
+A browser version of the same game with an on-screen keyboard, a hint for each word, a drawn hangman and a Play Again button. It uses the same 5 words and the same limit of 6 incorrect guesses as the Python version.
 
 - **Technologies:** HTML5, CSS3, JavaScript (Canvas API)
 - **How to run:** open `index.html` in any modern browser. No install needed.
