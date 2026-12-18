@@ -1,54 +1,69 @@
 # Hangman Game
 
-A browser-based Hangman game built with plain HTML, CSS, and JavaScript. Guess the hidden word one letter at a time before the drawing of the hangman is complete.
+Task 1 of the **CodeAlpha Python Internship**: a classic Hangman word-guessing game. The repository contains two versions:
 
-## Features
+1. **Python console version** (`hangman.py`): the task submission, built to the task scope.
+2. **Web version** (`index.html`, `Hangman.css`, `Hangman.js`): an extra browser version of the same game with a drawn hangman.
 
-- 38 tech-themed words, each with a hint (never the same word twice in a row)
-- On-screen A–Z keyboard **and** physical keyboard support
-- Hangman drawn on an HTML canvas, one body part per wrong guess (6 allowed)
-- Incorrect-guess counter
-- Win / game-over popup with the answer revealed
-- "Play Again" button, or press Enter after a round ends
-- Responsive layout for desktop and mobile
-- Sharp canvas drawing on high-DPI (Retina) screens
+## Python Console Version
 
-## Technologies Used
+### Task scope
+- A small list of 5 predefined words (no file or API)
+- 6 incorrect guesses allowed
+- Basic console input and output (no graphics or audio)
 
-- HTML5
-- CSS3 (Flexbox, media queries)
-- JavaScript (ES6+, Canvas API)
+### Features
+- Random word chosen from 5 words: `python`, `intern`, `coding`, `laptop`, `developer`
+- Shows the word progress after each guess (e.g. `p _ t _ o n`)
+- Shows guessed letters and the incorrect guesses left
+- Input validation: accepts one letter at a time, ignores uppercase, rejects numbers and repeated letters (a repeated letter does not cost a guess)
+- Win and lose messages that reveal the word
 
-No frameworks, libraries, or build tools are required.
-
-## How to Run
-
-1. Download or clone this repository:
+### How to run
+1. Install [Python 3](https://www.python.org/downloads/) (3.8 or newer).
+2. Download or clone this repository:
    ```bash
    git clone https://github.com/kotharisaipriya7-oss/Hangman-Game.git
    cd Hangman-Game
    ```
-2. Open `index.html` in any modern web browser (double-click it).
+3. Run the game:
+   ```bash
+   python hangman.py
+   ```
+   (On some systems use `python3 hangman.py`.)
+
+### Example
+```
+=== HANGMAN ===
+I'm thinking of a word with 6 letters.
+You can make up to 6 incorrect guesses.
+
+_ _ _ _ _ _
+Guessed letters: none
+Incorrect guesses left: 6
+Guess a letter: p
+Good guess! 'p' is in the word.
+```
+
+## Web Version (extra)
+
+A browser version with an on-screen keyboard, hints, a drawn hangman and a Play Again button. It uses a longer list of 38 tech-themed words.
+
+- **Technologies:** HTML5, CSS3, JavaScript (Canvas API)
+- **How to run:** open `index.html` in any modern browser. No install needed.
 
 ## Project Structure
 
 ```
 Hangman-Game/
-├── index.html     # Page structure
-├── Hangman.css    # Styling and responsive layout
-├── Hangman.js     # Game logic and canvas drawing
+├── hangman.py     # Python console version (Task 1)
+├── index.html     # Web version: page structure
+├── Hangman.css    # Web version: styling
+├── Hangman.js     # Web version: game logic and drawing
 ├── README.md
 └── .gitignore
 ```
 
-## How to Add Your Own Words
+## About This Project
 
-Open `Hangman.js` and add an entry to the `words` array at the top:
-
-```js
-{ word: "example", hint: "Your hint here" }
-```
-
-## Live Demo (GitHub Pages)
-
-After pushing, go to **Settings → Pages**, set the source to the `main` branch and `/ (root)`, and save. The game will be playable at `https://kotharisaipriya7-oss.github.io/Hangman-Game/`.
+The idea and task requirements are from the CodeAlpha internship. The code was written with AI assistance (Claude) and then tested by me.
