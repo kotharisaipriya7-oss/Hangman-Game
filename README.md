@@ -59,7 +59,7 @@ A browser version of the same game with an on-screen keyboard, a hint for each w
 
 ## Project Structure
 
-```
+
 Hangman-Game/
 ├── hangman.py     # Python console version (Task 1)
 ├── index.html     # Web version: page structure
