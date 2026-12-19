@@ -5,6 +5,10 @@ Task 1 of the **CodeAlpha Python Internship**: a classic Hangman word-guessing g
 1. **Python console version** (`hangman.py`): the task submission, built to the task scope.
 2. **Web version** (`index.html`, `Hangman.css`, `Hangman.js`): an extra browser version of the same game with a drawn hangman.
 
+## Links
+
+- **GitHub repository:** [https://github.com/kotharisaipriya7-oss/Hangman-Game](https://github.com/kotharisaipriya7-oss/Hangman-Game)
+
 ## Python Console Version
 
 ### Task scope
