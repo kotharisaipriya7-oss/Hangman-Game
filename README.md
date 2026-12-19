@@ -8,6 +8,7 @@ Task 1 of the **CodeAlpha Python Internship**: a classic Hangman word-guessing g
 ## Links
 
 - **GitHub repository:** [https://github.com/kotharisaipriya7-oss/Hangman-Game](https://github.com/kotharisaipriya7-oss/Hangman-Game)
+- **Live demo (web version):** [https://kotharisaipriya7-oss.github.io/Hangman-Game/](https://kotharisaipriya7-oss.github.io/Hangman-Game/)
 
 ## Python Console Version
 
