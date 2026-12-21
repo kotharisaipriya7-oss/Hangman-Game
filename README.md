@@ -1,44 +1,56 @@
-# Hangman Game
+# CodeAlpha Tasks
 
-Task 1 of the **CodeAlpha Python Internship**: a classic Hangman word-guessing game. The repository contains two versions:
+This repository contains Python internship tasks completed for the **CodeAlpha Python Internship**.
 
-1. **Python console version** (`hangman.py`): the task submission, built to the task scope.
-2. **Web version** (`index.html`, `Hangman.css`, `Hangman.js`): an extra browser version of the same game with a drawn hangman.
+## Task 1: Hangman Game
+
+A classic Hangman word-guessing game implemented in two versions:
+
+1. **Python console version** (`hangman.py`) — the main internship task submission, built to the task requirements.
+2. **Web version** (`index.html`, `Hangman.css`, `Hangman.js`) — an additional browser-based version with an on-screen keyboard and a drawn hangman.
 
 ## Links
 
-- **GitHub repository:** [https://github.com/kotharisaipriya7-oss/Hangman-Game](https://github.com/kotharisaipriya7-oss/codealpha_tasks)
-- **Live demo (web version):** [https://kotharisaipriya7-oss.github.io/Hangman-Game/](https://kotharisaipriya7-oss.github.io/codealpha_tasks/)
+- **GitHub repository:** [CodeAlpha Tasks](https://github.com/kotharisaipriya7-oss/codealpha_tasks)
+- **Live demo (web version):** [Play Hangman](https://kotharisaipriya7-oss.github.io/codealpha_tasks/)
 
 ## Python Console Version
 
-### Task scope
-- A small list of 5 predefined words (no file or API)
-- 6 incorrect guesses allowed
-- Basic console input and output (no graphics or audio)
+### Task Scope
+
+- Uses a small list of 5 predefined words (no file or API).
+- Allows up to 6 incorrect guesses.
+- Uses basic console input and output (no graphics or audio).
 
 ### Features
-- Random word chosen from 5 words: `python`, `intern`, `coding`, `laptop`, `developer`
-- Shows the word progress after each guess (e.g. `p _ t _ o n`)
-- Shows guessed letters and the incorrect guesses left
-- Input validation: accepts one letter at a time, ignores uppercase, rejects numbers and repeated letters (a repeated letter does not cost a guess)
-- Win and lose messages that reveal the word
 
-### How to run
-1. Install [Python 3](https://www.python.org/downloads/) (3.8 or newer).
-2. Download or clone this repository:
+- Randomly selects one word from: `python`, `intern`, `coding`, `laptop`, and `developer`.
+- Displays word progress after each guess (for example, `p _ t _ o n`).
+- Displays guessed letters and the number of incorrect guesses remaining.
+- Validates input: accepts one letter at a time, converts uppercase input to lowercase, and rejects numbers and repeated letters. Repeated guesses do not reduce the remaining attempts.
+- Displays a win or lose message and reveals the word.
+
+### How to Run
+
+1. Install [Python 3](https://www.python.org/downloads/) (version 3.8 or newer).
+2. Clone this repository:
+
    ```bash
-   git clone https://github.com/kotharisaipriya7-oss/Hangman-Game.git
-   cd Hangman-Game
+   git clone https://github.com/kotharisaipriya7-oss/codealpha_tasks.git
+   cd codealpha_tasks
    ```
-3. Run the game:
+
+3. Run the console game:
+
    ```bash
    python hangman.py
    ```
-   (On some systems use `python3 hangman.py`.)
+
+   On some systems, use `python3 hangman.py`.
 
 ### Example
-```
+
+```text
 === HANGMAN ===
 I'm thinking of a word with 6 letters.
 You can make up to 6 incorrect guesses.
@@ -50,25 +62,26 @@ Guess a letter: p
 Good guess! 'p' is in the word.
 ```
 
-## Web Version (extra)
+## Web Version (Extra)
 
-A browser version of the same game with an on-screen keyboard, a hint for each word, a drawn hangman and a Play Again button. It uses the same 5 words and the same limit of 6 incorrect guesses as the Python version.
+The browser version includes an on-screen keyboard, a hint for each word, a drawn hangman, and a **Play Again** button. It uses the same five words and the same limit of six incorrect guesses as the Python console version.
 
-- **Technologies:** HTML5, CSS3, JavaScript (Canvas API)
-- **How to run:** open `index.html` in any modern browser. No install needed.
+- **Technologies:** HTML5, CSS3, JavaScript, and the Canvas API.
+- **How to run locally:** Open `index.html` in any modern web browser. No installation is required.
+- **Live demo:** [Play Hangman](https://kotharisaipriya7-oss.github.io/codealpha_tasks/)
 
 ## Project Structure
 
-
-Hangman-Game/
-├── hangman.py     # Python console version (Task 1)
-├── index.html     # Web version: page structure
-├── Hangman.css    # Web version: styling
-├── Hangman.js     # Web version: game logic and drawing
+```text
+codealpha_tasks/
+├── hangman.py      # Python console version (Task 1)
+├── index.html      # Web version: page structure
+├── Hangman.css     # Web version: styling
+├── Hangman.js      # Web version: game logic and drawing
 ├── README.md
 └── .gitignore
 ```
 
 ## About This Project
 
-The idea and task requirements are from the CodeAlpha internship. The code was written with AI assistance (Claude) and then tested by me.
+The idea and task requirements are based on the CodeAlpha internship. The code was developed with AI assistance (Claude) and then tested by me.
