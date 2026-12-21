@@ -2,6 +2,12 @@
 
 A beginner-friendly project built with Python and HTML, CSS, and JavaScript. It allows users to add stocks, track quantities, and calculate the total investment using sample stock prices.
 
+## Live Demo
+
+[Open the Stock Portfolio Tracker](https://kotharisaipriya7-oss.github.io/codealpha_tasks/Stock-Portfolio-Tracker/Web-Version/stock.html)
+
+The browser version is hosted with GitHub Pages. The Python console version must be run locally.
+
 ## Project Versions
 
 ### 1. Python Console Version
