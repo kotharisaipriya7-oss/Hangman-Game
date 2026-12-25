@@ -8,7 +8,7 @@ A simple rule-based chatbot that runs in the browser. It compares your message w
 
 ## Live Demo
 
-[Open the web version](https://kotharisaipriya7-oss.github.io/codealpha_tasks/Task-3-Basic-Chatbot/)
+[Open the web version](https://kotharisaipriya7-oss.github.io/codealpha_tasks/Task-3-Basic-Chatbot/?v=2)
 
 ## Features
 
