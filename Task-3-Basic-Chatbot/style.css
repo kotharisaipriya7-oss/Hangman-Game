@@ -1,15 +1,22 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #d0eebd;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
 }
 
 .chat-container {
     background-color: white;
-    width: 350px;
+    width: 100%;
+    max-width: 400px;
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 0 10px gray;
@@ -18,6 +25,13 @@ body {
 h1 {
     text-align: center;
     color: #2457a7;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-top: 0;
 }
 
 #chat-box {
@@ -26,36 +40,74 @@ h1 {
     border: 1px solid lightgray;
     padding: 10px;
     margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.bot,
+.user {
+    padding: 8px;
+    border-radius: 5px;
+    overflow-wrap: anywhere;
 }
 
 .bot {
     background-color: #e0eaff;
-    padding: 8px;
-    border-radius: 5px;
 }
 
 .user {
     background-color: #d5f5dc;
-    padding: 8px;
-    border-radius: 5px;
     text-align: right;
 }
 
 .input-area {
     display: flex;
-    gap: 5px;
+    gap: 8px;
 }
 
 input {
+    min-width: 0;
     flex: 1;
     padding: 10px;
+    border: 1px solid #b8c4d6;
+    border-radius: 5px;
 }
 
 button {
     background-color: #2457a7;
     color: white;
     border: none;
-    padding: 10px;
+    padding: 10px 16px;
     cursor: pointer;
     border-radius: 5px;
+}
+
+button:hover:not(:disabled) {
+    background-color: #183f7c;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 380px) {
+    .chat-container {
+        padding: 15px;
+    }
+
+    .input-area {
+        flex-direction: column;
+    }
 }
