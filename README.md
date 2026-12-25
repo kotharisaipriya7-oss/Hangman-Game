@@ -9,12 +9,27 @@ A classic Hangman word-guessing game implemented in two versions:
 1. **Python console version** (`hangman.py`) — the main internship task submission, built to the task requirements.
 2. **Web version** (`index.html`, `Hangman.css`, `Hangman.js`) — an additional browser-based version with an on-screen keyboard and a drawn hangman.
 
+## Task 2: Stock Portfolio Tracker
+
+A beginner-friendly stock portfolio tracker that lets users enter stock symbols and quantities, then calculates the total investment using predefined stock prices.
+
+- **Technologies:** HTML, CSS, and JavaScript.
+- **Project folder:** [Stock Portfolio Tracker](Stock-Portfolio-Tracker/)
+
+## Task 3: Basic Chatbot
+
+A simple rule-based chatbot that matches user messages with predefined responses. The browser version is built using HTML, CSS, and JavaScript, with a Python console version also included.
+
+- **Technologies:** HTML, CSS, JavaScript, and Python.
+- **Source code:** [Task-3-Basic-Chatbot](Task-3-Basic-Chatbot/)
+- **Live demo:** [Try the Basic Chatbot](https://kotharisaipriya7-oss.github.io/codealpha_tasks/Task-3-Basic-Chatbot/)
+
 ## Links
 
 - **GitHub repository:** [CodeAlpha Tasks](https://github.com/kotharisaipriya7-oss/codealpha_tasks)
-- **Live demo (web version):** [Play Hangman](https://kotharisaipriya7-oss.github.io/codealpha_tasks/)
+- **Task 1 live demo:** [Play Hangman](https://kotharisaipriya7-oss.github.io/codealpha_tasks/)
 
-## Python Console Version
+## Python Console Version — Task 1
 
 ### Task Scope
 
@@ -62,25 +77,13 @@ Guess a letter: p
 Good guess! 'p' is in the word.
 ```
 
-## Web Version (Extra)
+## Task 1 Web Version (Extra)
 
 The browser version includes an on-screen keyboard, a hint for each word, a drawn hangman, and a **Play Again** button. It uses the same five words and the same limit of six incorrect guesses as the Python console version.
 
 - **Technologies:** HTML5, CSS3, JavaScript, and the Canvas API.
 - **How to run locally:** Open `index.html` in any modern web browser. No installation is required.
 - **Live demo:** [Play Hangman](https://kotharisaipriya7-oss.github.io/codealpha_tasks/)
-
-## Project Structure
-
-```text
-codealpha_tasks/
-├── hangman.py      # Python console version (Task 1)
-├── index.html      # Web version: page structure
-├── Hangman.css     # Web version: styling
-├── Hangman.js      # Web version: game logic and drawing
-├── README.md
-└── .gitignore
-```
 
 ## About This Project
 
