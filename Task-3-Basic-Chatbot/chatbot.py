@@ -1,24 +1,43 @@
-user_chat = ["hi", "How are You", "Bye"]
-bot_chat = ["Hello", "I'm fine", "Goodbye"]
+user_chat = ["hi", "how are you", "bye"]
+bot_chat = ["Hello!", "I'm fine, thank you.", "Goodbye!"]
+
 
 def user_bot(user_chat, bot_chat):
+    print("BASIC CHATBOT")
+    print("Try: hi, how are you, or bye")
+
     while True:
-        word = input("You: ")
+        word = input("\nYou: ").strip()
+
+        if word == "":
+            print("Bot: Please type a message.")
+            continue
 
         found = False
 
         for i in range(len(user_chat)):
-            if word.lower() == user_chat[i].lower():
+            if word.lower() == user_chat[i]:
                 print("Bot:", bot_chat[i])
                 found = True
                 break
 
-        else:
+        if not found:
             print("Bot: Sorry, I didn't understand that.")
 
-        choice = input("Continue chatting? (Y/N): ").lower()
-
-        if choice == "no":
+        if word.lower() == "bye":
             break
 
-user_bot(user_chat, bot_chat)
+        while True:
+            choice = input("Continue chatting? (Y/N): ").strip().lower()
+
+            if choice in ("y", "yes"):
+                break
+            elif choice in ("n", "no"):
+                print("Bot: Goodbye!")
+                return
+            else:
+                print("Please enter Y or N.")
+
+
+if __name__ == "__main__":
+    user_bot(user_chat, bot_chat)
