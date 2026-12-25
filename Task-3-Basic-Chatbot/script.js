@@ -1,55 +1,48 @@
-let user_chat = ["hi", "How are You", "Bye"];
+const userChat = ["hi", "how are you", "bye"];
+const botChat = ["Hello!", "I'm fine, thank you.", "Goodbye!"];
 
-let bot_chat = ["Hello", "I'm fine", "Goodbye"];
+const chatForm = document.getElementById("chat-form");
+const userInput = document.getElementById("user-input");
+const chatBox = document.getElementById("chat-box");
 
-function sendMessage() {
+function addMessage(message, className) {
+    const messageElement = document.createElement("p");
+    messageElement.className = className;
+    messageElement.textContent = message;
+    chatBox.appendChild(messageElement);
 
-    let word = document.getElementById("user-input").value.trim();
+    // Keep the latest message visible.
+    chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+function sendMessage(event) {
+    event.preventDefault();
+
+    const word = userInput.value.trim();
 
     if (word === "") {
+        userInput.focus();
         return;
     }
 
-    let chatBox = document.getElementById("chat-box");
+    addMessage("You: " + word, "user");
 
-    // Display user's message
-    let userMessage = document.createElement("p");
-    userMessage.className = "user";
-    userMessage.textContent = "You: " + word;
+    const message = word.toLowerCase();
+    const replyIndex = userChat.indexOf(message);
 
-    chatBox.appendChild(userMessage);
-
-    let found = false;
-
-    // Check for matching message
-    for (let i = 0; i < user_chat.length; i++) {
-
-        if (word.toLowerCase() === user_chat[i].toLowerCase()) {
-
-            let botMessage = document.createElement("p");
-            botMessage.className = "bot";
-            botMessage.textContent = "Bot: " + bot_chat[i];
-
-            chatBox.appendChild(botMessage);
-
-            found = true;
-            break;
-        }
+    if (replyIndex !== -1) {
+        addMessage("Bot: " + botChat[replyIndex], "bot");
+    } else {
+        addMessage("Bot: Sorry, I didn't understand that.", "bot");
     }
 
-    // If no match is found
-    if (!found) {
+    userInput.value = "";
+    userInput.focus();
 
-        let botMessage = document.createElement("p");
-        botMessage.className = "bot";
-        botMessage.textContent = "Bot: Sorry, I didn't understand that.";
-
-        chatBox.appendChild(botMessage);
+    if (message === "bye") {
+        userInput.disabled = true;
+        chatForm.querySelector("button").disabled = true;
     }
-
-    // Clear input
-    document.getElementById("user-input").value = "";
-
-    // Scroll to latest message
-    chatBox.scrollTop = chatBox.scrollHeight;
 }
+
+chatForm.addEventListener("submit", sendMessage);
