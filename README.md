@@ -1,90 +1,54 @@
-# CodeAlpha Tasks
+# CodeAlpha Internship Tasks
 
-This repository contains Python internship tasks completed for the **CodeAlpha Python Internship**.
+This repository contains the projects I worked on during my CodeAlpha Python Internship. Each task has its own folder or files, along with instructions for running it.
 
-## Task 1: Hangman Game
+## Projects
 
-A classic Hangman word-guessing game implemented in two versions:
+### Task 1 – Hangman Game
 
-1. **Python console version** (`hangman.py`) — the main internship task submission, built to the task requirements.
-2. **Web version** (`index.html`, `Hangman.css`, `Hangman.js`) — an additional browser-based version with an on-screen keyboard and a drawn hangman.
+A word-guessing game where the player guesses one letter at a time.
 
-## Task 2: Stock Portfolio Tracker
+- **Python version:** Runs in the terminal using a list of five words.
+- **Web version:** Includes an on-screen keyboard, hints, a hangman drawing, and a Play Again button.
+- **Run the Python version:** `python hangman.py`
+- **Web version:** [Play Hangman](https://kotharisaipriya7-oss.github.io/codealpha_tasks/)
 
-A beginner-friendly stock portfolio tracker that lets users enter stock symbols and quantities, then calculates the total investment using predefined stock prices.
+### Task 2 – Stock Portfolio Tracker
 
-- **Technologies:** HTML, CSS, and JavaScript.
-- **Project folder:** [Stock Portfolio Tracker](Stock-Portfolio-Tracker/)
+A small tracker for adding stock symbols and quantities and calculating their value using fixed sample prices.
 
-## Task 3: Basic Chatbot
+- **Python version:** Takes input in the terminal and prints a portfolio summary.
+- **Web version:** Lets you add and remove stocks in a table.
+- **Technologies:** Python, HTML, CSS, and JavaScript.
+- **Project files:** [Stock-Portfolio-Tracker](Stock-Portfolio-Tracker/)
+- **Web demo:** [Open Stock Portfolio Tracker](https://kotharisaipriya7-oss.github.io/codealpha_tasks/Stock-Portfolio-Tracker/Web-Version/stock.html)
 
-A simple rule-based chatbot that matches user messages with predefined responses. The browser version is built using HTML, CSS, and JavaScript, with a Python console version also included.
+### Task 3 – Basic Chatbot
 
-- **Technologies:** HTML, CSS, JavaScript, and Python.
-- **Source code:** [Task-3-Basic-Chatbot](Task-3-Basic-Chatbot/)
-- **Live demo:** [Try the Basic Chatbot](https://kotharisaipriya7-oss.github.io/codealpha_tasks/Task-3-Basic-Chatbot/)
+A rule-based chatbot that checks messages against a few predefined phrases and displays the matching reply.
 
-## Links
+- **Python version:** Runs in the terminal.
+- **Web version:** A simple chat window with message input and predefined replies.
+- **Technologies:** Python, HTML, CSS, and JavaScript.
+- **Project files:** [Task-3-Basic-Chatbot](Task-3-Basic-Chatbot/)
+- **Web demo:** [Open Basic Chatbot](https://kotharisaipriya7-oss.github.io/codealpha_tasks/Task-3-Basic-Chatbot/)
 
-- **GitHub repository:** [CodeAlpha Tasks](https://github.com/kotharisaipriya7-oss/codealpha_tasks)
-- **Task 1 live demo:** [Play Hangman](https://kotharisaipriya7-oss.github.io/codealpha_tasks/)
+## Running the Python Projects
 
-## Python Console Version — Task 1
-
-### Task Scope
-
-- Uses a small list of 5 predefined words (no file or API).
-- Allows up to 6 incorrect guesses.
-- Uses basic console input and output (no graphics or audio).
-
-### Features
-
-- Randomly selects one word from: `python`, `intern`, `coding`, `laptop`, and `developer`.
-- Displays word progress after each guess (for example, `p _ t _ o n`).
-- Displays guessed letters and the number of incorrect guesses remaining.
-- Validates input: accepts one letter at a time, converts uppercase input to lowercase, and rejects numbers and repeated letters. Repeated guesses do not reduce the remaining attempts.
-- Displays a win or lose message and reveals the word.
-
-### How to Run
-
-1. Install [Python 3](https://www.python.org/downloads/) (version 3.8 or newer).
+1. Install Python 3.
 2. Clone this repository:
-
    ```bash
    git clone https://github.com/kotharisaipriya7-oss/codealpha_tasks.git
    cd codealpha_tasks
    ```
-
-3. Run the console game:
-
+3. Run the file for the task you want to try:
    ```bash
    python hangman.py
    ```
 
-   On some systems, use `python3 hangman.py`.
+For Task 2 and Task 3, open the relevant Python file inside its project folder and run it with Python.
 
-### Example
+## Notes
 
-```text
-=== HANGMAN ===
-I'm thinking of a word with 6 letters.
-You can make up to 6 incorrect guesses.
-
-_ _ _ _ _ _
-Guessed letters: none
-Incorrect guesses left: 6
-Guess a letter: p
-Good guess! 'p' is in the word.
-```
-
-## Task 1 Web Version (Extra)
-
-The browser version includes an on-screen keyboard, a hint for each word, a drawn hangman, and a **Play Again** button. It uses the same five words and the same limit of six incorrect guesses as the Python console version.
-
-- **Technologies:** HTML5, CSS3, JavaScript, and the Canvas API.
-- **How to run locally:** Open `index.html` in any modern web browser. No installation is required.
-- **Live demo:** [Play Hangman](https://kotharisaipriya7-oss.github.io/codealpha_tasks/)
-
-## About This Project
-
-The idea and task requirements are based on the CodeAlpha internship. The code was developed with AI assistance (Claude) and then tested by me.
+- The stock prices in Task 2 are sample values written in the code. They are not live market prices.
+- Task 3 uses predefined replies. It is a basic rule-based chatbot, not an AI chatbot.
